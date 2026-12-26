@@ -36,6 +36,28 @@ Designed as a clean **star schema** centered on `fact_orders`:
    * Order volume distribution by risk tier (*High*, *Medium*, *Low*) and average risk score by seller state.
    * Actionable escalation table sorted descending by `risk_score`, highlighting `order_id`, `risk_tier`, origin/destination states, distance (km), estimated delivery days, freight-to-price ratio, and low-review flags.
 
+
+
+
+
+   ## Screenshots
+
+### 1. Executive Overview
+![Executive Overview Dashboard](images/01_executive_overview.png)
+*Tracks Total GMV (13.59M), Delivered Orders (96K), AOV (165.93), Late Delivery Rate (8.11%), Avg Review Score (4.09), monthly trends, and state/category breakdowns.*
+
+### 2. Seller SLA & Delivery Bottlenecks
+![Seller SLA & Delivery Bottlenecks Dashboard](images/02_seller_sla_bottlenecks.png)
+*Highlights Late Orders (8K), Avg Delivery Days (12.50), Avg Delay Days (8.87), Freight-to-Price Ratio (16.57%), seller scatter analysis, and regional delivery performance.*
+
+### 3. AI Risk & Escalation Queue
+![AI Risk & Escalation Queue Dashboard](images/03_ai_risk_escalation_queue.png)
+*Monitors 19K scored orders (~1K High Risk, 0.46 avg risk score) with an interactive `risk_tier` slicer, state-level risk ranking, and a priority-sorted escalation table.*
+
+### 4. Data Model (Star Schema)
+![Power BI Star Schema Model View](images/04_data_model.png)
+*Star schema centered on `fact_orders` with `dim_date`, `dim_customers`, `dim_products`, `dim_sellers`, `fact_order_items`, and `risk_queue`.*
+
 ## Tech Stack
 * **BI & Visualization:** Power BI Desktop (`olist_revenue_sla_command_center.pbix`)
 * **Modeling & Calculations:** Star Schema, DAX
