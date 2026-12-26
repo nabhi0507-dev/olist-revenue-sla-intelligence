@@ -67,15 +67,15 @@ Designed as a **star schema** centered on `fact_orders`:
 ## Screenshots
 
 ### 1. Executive Overview
-![Executive Overview Dashboard](reports/figures/01_executive_overview.png)
+![Executive Overview Dashboard](images/Screenshot%202026-12-27%20020522.png)
 *Tracks Total GMV (13.59M), Delivered Orders (96K), AOV (165.93), Late Delivery Rate (8.11%), Avg Review Score (4.09), monthly GMV vs. late rate trends (2016–2018), state and product category breakdowns, and delivery performance split (Early: 89K / 91.88%, Late: 8K / 8.11%).*
 
 ### 2. Seller SLA & Delivery Bottlenecks
-![Seller SLA & Delivery Bottlenecks Dashboard](reports/figures/02_seller_sla_bottlenecks.png)
+![Seller SLA & Delivery Bottlenecks Dashboard](images/Screenshot%202026-12-27%20020539.png)
 *Highlights Late Orders (8K), Avg Delivery Days (12.50), Avg Delay Days (8.87), Freight-to-Price Ratio (16.57%), a seller scatter plot (Late Delivery Rate % vs. Avg Review Score, sized by GMV), regional delivery comparisons across macro-regions, and a seller-level breakdown table.*
 
 ### 3. AI Risk & Escalation Queue
-![AI Risk & Escalation Queue Dashboard](reports/figures/03_ai_risk_escalation_queue.png)
+![AI Risk & Escalation Queue Dashboard](images/Screenshot%202026-12-27%20020557.png)
 *Monitors 19K scored orders (~1K High Risk, 0.46 avg risk score, 4.09 avg review score) with an interactive `risk_tier` slicer, order volume by risk tier, average risk score by seller state, and a priority-sorted escalation table.*
 
 ## Author
